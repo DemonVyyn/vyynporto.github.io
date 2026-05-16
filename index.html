@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Muhammad Arifin — Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <!-- ══════════ LOADER ══════════ -->
+    <div id="loader">
+        <div class="loader-logo">XiaoVyyn</div>
+        <div class="loader-sub">Muhammad Arifin</div>
+        <div style="margin-top: 36px; width: 240px">
+            <div class="loader-bar-wrap">
+                <div class="loader-bar"></div>
+            </div>
+            <div id="loader-pct" class="loader-pct" style="text-align: right; margin-top: 6px">
+                0%
+            </div>
+        </div>
+        <!-- decorative corners -->
+        <div style="
+                    position: absolute;
+                    top: 30px;
+                    left: 30px;
+                    width: 40px;
+                    height: 40px;
+                    border-top: 2px solid rgba(0, 245, 255, 0.4);
+                    border-left: 2px solid rgba(0, 245, 255, 0.4);
+                "></div>
+        <div style="
+                    position: absolute;
+                    top: 30px;
+                    right: 30px;
+                    width: 40px;
+                    height: 40px;
+                    border-top: 2px solid rgba(255, 0, 204, 0.4);
+                    border-right: 2px solid rgba(255, 0, 204, 0.4);
+                "></div>
+        <div style="
+                    position: absolute;
+                    bottom: 30px;
+                    left: 30px;
+                    width: 40px;
+                    height: 40px;
+                    border-bottom: 2px solid rgba(255, 0, 204, 0.4);
+                    border-left: 2px solid rgba(255, 0, 204, 0.4);
+                "></div>
+        <div style="
+                    position: absolute;
+                    bottom: 30px;
+                    right: 30px;
+                    width: 40px;
+                    height: 40px;
+                    border-bottom: 2px solid rgba(0, 245, 255, 0.4);
+                    border-right: 2px solid rgba(0, 245, 255, 0.4);
+                "></div>
+    </div>
+
+    <!-- ══════════ SCROLL TOP ══════════ -->
+    <button id="scrollTop" aria-label="Scroll to top">
+        <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+            <path d="M18 15l-6-6-6 6" />
+        </svg>
+    </button>
+
+    <!-- ══════════════════════════════════
+     NAVBAR
+══════════════════════════════════ -->
+    <nav>
+        <div class="nav-inner">
+            <a href="#home" class="logo">Wang<span>Vyyn</span><span style="
+                            color: var(--yellow);
+                            text-shadow: 0 0 8px var(--yellow);
+                        ">.</span></a>
+
+            <div class="nav-links">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#social" class="nav-link">Social</a>
+                <a href="#gaming" class="nav-link">Gaming</a>
+            </div>
+
+            <div style="display: flex; align-items: center; gap: 12px">
+                <a href="mailto:muhammadarifinnn@gmail.com" class="btn-contact-nav desktop-only">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M2 21l21-9L2 3v7l15 2-15 2z" />
+                    </svg>
+                    Contact Me
+                </a>
+                <button class="hamburger-btn" id="hamburger" aria-label="Menu">
+                    <svg id="icon-open" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2"
+                        viewBox="0 0 24 24">
+                        <line x1="3" y1="6" x2="21" y2="6" />
+                        <line x1="3" y1="12" x2="21" y2="12" />
+                        <line x1="3" y1="18" x2="21" y2="18" />
+                    </svg>
+                    <svg id="icon-close" class="hidden" width="24" height="24" fill="none" stroke="currentColor"
+                        stroke-width="2" viewBox="0 0 24 24">
+                        <line x1="18" y1="6" x2="6" y2="18" />
+                        <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu">
+            <div style="display: flex; flex-direction: column; gap: 18px">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#social" class="nav-link">Social</a>
+                <a href="#gaming" class="nav-link">Gaming</a>
+                <a href="mailto:muhammadarifinnn@gmail.com" class="btn-contact-nav" style="align-self: flex-start">
+                    <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M2 21l21-9L2 3v7l15 2-15 2z" />
+                    </svg>
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ══════════════════════════════════
+     HERO
+══════════════════════════════════ -->
+    <section id="home">
+        <canvas id="particles"></canvas>
+
+        <div class="hero-content">
+            <div class="hero-grid">
+                <!-- LEFT -->
+                <div class="fade-left">
+                    <div class="hero-greeting">Halo Saya,</div>
+
+                    <h1 class="hero-name flicker-title">
+                        <div class="glitch-wrap" data-text="Muhammad">
+                            Muhammad
+                        </div>
+                        <br />
+                        <div class="glitch-wrap" data-text="Arifin" style="
+                                    color: var(--cyan);
+                                    text-shadow: 0 0 30px var(--cyan);
+                                ">
+                            Arifin
+                        </div>
+                    </h1>
+
+                    <div class="typed-line">
+                        <span id="typed-text"></span><span class="typed-cursor"></span>
+                    </div>
+
+                    <p class="hero-desc">
+                        Saya adalah mahasiswa aktif jurusan IT prodi TRPL
+                        yang memiliki minat besar di bidang teknologi,
+                        pengembangan website, dan perangkat lunak.
+                    </p>
+
+                    <div style="display: flex; flex-wrap: wrap; gap: 14px">
+                        <a href="#about" class="btn-neon btn-neon-primary">
+                            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <circle cx="12" cy="8" r="4" />
+                                <path d="M4 20c0-4 3.6-7 8-7s8 3 8 7" />
+                            </svg>
+                            Lihat Profil
+                        </a>
+                    </div>
+                    <!-- stat counters -->
+                    <div style="display: flex; gap: 28px; margin-top: 36px">
+                        <div>
+                            <div style="
+                                        font-family: 'Orbitron', monospace;
+                                        font-size: 1.6rem;
+                                        font-weight: 900;
+                                        color: var(--cyan);
+                                        text-shadow: 0 0 12px var(--cyan);
+                                    ">
+                                1+
+                            </div>
+                            <div style="
+                                        font-size: 0.72rem;
+                                        color: #475569;
+                                        letter-spacing: 0.1em;
+                                    ">
+                                Tahun Belajar
+                            </div>
+                        </div>
+                        <div style="
+                                    width: 1px;
+                                    background: rgba(0, 245, 255, 0.15);
+                                "></div>
+                        <div>
+                            <div style="
+                                        font-family: 'Orbitron', monospace;
+                                        font-size: 1.6rem;
+                                        font-weight: 900;
+                                        color: var(--magenta);
+                                        text-shadow: 0 0 12px var(--magenta);
+                                    ">
+                                8+
+                            </div>
+                            <div style="
+                                        font-size: 0.72rem;
+                                        color: #475569;
+                                        letter-spacing: 0.1em;
+                                    ">
+                                Skill Dipelajari
+                            </div>
+                        </div>
+                        <div style="
+                                    width: 1px;
+                                    background: rgba(0, 245, 255, 0.15);
+                                "></div>
+                        <div>
+                            <div style="
+                                        font-family: 'Orbitron', monospace;
+                                        font-size: 1.6rem;
+                                        font-weight: 900;
+                                        color: var(--yellow);
+                                        text-shadow: 0 0 12px var(--yellow);
+                                    ">
+                                IT
+                            </div>
+                            <div style="
+                                        font-size: 0.72rem;
+                                        color: #475569;
+                                        letter-spacing: 0.1em;
+                                    ">
+                                Prodi TRPL
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT -->
+                <div class="fade-right" style="
+                            display: flex;
+                            flex-direction: column;
+                            align-items: center;
+                            gap: 22px;
+                        ">
+                    <!-- holographic avatar -->
+                    <div class="avatar-container">
+                        <div class="avatar-orbit">
+                            <div class="orbit-dot" style="
+                                        width: 8px;
+                                        height: 8px;
+                                        background: var(--cyan);
+                                        color: var(--cyan);
+                                        top: -4px;
+                                        left: calc(50% - 4px);
+                                    "></div>
+                            <div class="orbit-dot" style="
+                                        width: 6px;
+                                        height: 6px;
+                                        background: var(--magenta);
+                                        color: var(--magenta);
+                                        bottom: -3px;
+                                        left: calc(50% - 3px);
+                                    "></div>
+                        </div>
+                        <div class="avatar-orbit2">
+                            <div class="orbit-dot" style="
+                                        width: 5px;
+                                        height: 5px;
+                                        background: var(--yellow);
+                                        color: var(--yellow);
+                                        top: -2.5px;
+                                        right: 50px;
+                                    "></div>
+                        </div>
+                        <div class="avatar-ring-outer">
+                            <div class="avatar-inner">
+                                <img src="/assets/arifin.jpeg" alt="avatar" style="
+                                            width: 100%;
+                                            height: 100%;
+                                            object-fit: cover;
+                                            object-position: 50% 20%;
+                                            border-radius: 50%;
+                                        " />
+                                <!-- scan line on avatar -->
+                                <div style="
+                                            position: absolute;
+                                            inset: 0;
+                                            background: repeating-linear-gradient(
+                                                0deg,
+                                                transparent,
+                                                transparent 3px,
+                                                rgba(0, 245, 255, 0.03) 3px,
+                                                rgba(0, 245, 255, 0.03) 4px
+                                            );
+                                            border-radius: 50%;
+                                        "></div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- info holographic panel -->
+                    <div class="info-holo">
+                        <div class="info-holo-row">
+                            <div class="info-icon">
+                                <svg width="18" height="18" fill="none" stroke="var(--cyan)" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="info-label">Status</div>
+                                <div class="info-value">
+                                    Mahasiswa IT – TRPL
+                                </div>
+                            </div>
+                        </div>
+                        <div class="info-holo-row">
+                            <div class="info-icon">
+                                <svg width="18" height="18" fill="none" stroke="var(--magenta)" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                    <circle cx="12" cy="10" r="3" />
+                                </svg>
+                            </div>
+                            <div>
+                                <div class="info-label">Lokasi</div>
+                                <div class="info-value" style="
+                                            color: var(--magenta);
+                                            text-shadow: 0 0 8px var(--magenta);
+                                        ">
+                                    Indonesia, Batam
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- neon divider -->
+    <div class="neon-divider"></div>
+
+    <!-- ══════════════════════════════════
+     ABOUT SECTION
+══════════════════════════════════ -->
+    <section id="about" class="section-dark" style="padding: 80px 0">
+        <div class="bg-glow" style="width:260px;height:260px;background:var(--cyan);top:10%;left:-80px;"></div>
+        <div class="bg-glow"
+            style="width:220px;height:220px;background:var(--magenta);bottom:10%;right:-80px;animation-delay:2s;"></div>
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px">
+            <div style="
+                        display: grid;
+                        grid-template-columns: repeat(
+                            auto-fit,
+                            minmax(300px, 1fr)
+                        );
+                        gap: 40px;
+                        align-items: start;
+                        margin-bottom: 60px;
+                    ">
+                <!-- LEFT -->
+                <div class="fade-left">
+                    <div class="section-badge">Tentang Saya</div>
+                    <h2 class="section-title" style="margin-bottom: 8px">
+                        Pendidikan<br /><span style="
+                                    color: var(--cyan);
+                                    text-shadow: 0 0 15px var(--cyan);
+                                ">Sekarang</span>
+                    </h2>
+                    <div class="neon-underline" style="margin-bottom: 20px"></div>
+
+                    <p style="
+                                font-size: 0.88rem;
+                                color: #64748b;
+                                line-height: 1.8;
+                                margin-bottom: 24px;
+                            ">
+                        Saya sedang menempuh pendidikan di bidang Teknik
+                        Rekayasa Perangkat Lunak dengan fokus pada pengembangan perangkat
+                        lunak dan web. Selalu belajar hal baru dan menantang
+                        diri untuk berkembang.
+                    </p>
+
+                    <!-- Info box -->
+                    <div class="cp-panel">
+                        <div style="
+                                    display: flex;
+                                    align-items: center;
+                                    gap: 14px;
+                                ">
+                            <div style="
+                                        width: 48px;
+                                        height: 48px;
+                                        border-radius: 6px;
+                                        background: rgba(0, 245, 255, 0.1);
+                                        border: 1px solid rgba(0, 245, 255, 0.2);
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;
+                                        flex-shrink: 0;
+                                    ">
+                                <svg width="24" height="24" fill="none" stroke="var(--cyan)" stroke-width="2"
+                                    viewBox="0 0 24 24">
+                                    <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                    <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                                </svg>
+                            </div>
+                            <div style="
+                                        font-size: 0.82rem;
+                                        color: #94a3b8;
+                                        line-height: 2;
+                                    ">
+                                <div>
+                                    <span style="
+                                                color: var(--cyan);
+                                                font-family:
+                                                    'Orbitron', monospace;
+                                                font-size: 0.7rem;
+                                            ">JURUSAN</span>
+                                    : Teknik Informatika
+                                </div>
+                                <div>
+                                    <span style="
+                                                color: var(--cyan);
+                                                font-family:
+                                                    'Orbitron', monospace;
+                                                font-size: 0.7rem;
+                                            ">PRODI</span>&nbsp;&nbsp;&nbsp;&nbsp; : TRPL (Teknik
+                                    Rekayasa Perangkat Lunak)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RIGHT: Timeline -->
+                <div class="fade-right">
+                    <div class="cp-panel" style="position: relative">
+                        <!-- grad icon -->
+                        <div style="
+                                    position: absolute;
+                                    top: 20px;
+                                    right: 20px;
+                                    width: 50px;
+                                    height: 50px;
+                                    border-radius: 50%;
+                                    background: rgba(0, 245, 255, 0.1);
+                                    border: 1px solid var(--cyan);
+                                    display: flex;
+                                    align-items: center;
+                                    justify-content: center;
+                                    box-shadow: 0 0 20px rgba(0, 245, 255, 0.2);
+                                ">
+                            <svg width="24" height="24" fill="none" stroke="var(--cyan)" stroke-width="2"
+                                viewBox="0 0 24 24">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+                            </svg>
+                        </div>
+
+                        <!-- TL 1 -->
+                        <div style="
+                                    display: flex;
+                                    gap: 16px;
+                                    margin-bottom: 24px;
+                                ">
+                            <div style="
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: center;
+                                    ">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line" style="
+                                            flex: 1;
+                                            min-height: 40px;
+                                            margin-top: 4px;
+                                        "></div>
+                            </div>
+                            <div style="padding-bottom: 8px">
+                                <div class="tl-year">2025</div>
+                                <div class="tl-title">SMA </div>
+                                <div class="tl-desc">
+                                    Lulus dengan jurusan IPS
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TL 2 -->
+                        <div style="
+                                    display: flex;
+                                    gap: 16px;
+                                    margin-bottom: 24px;
+                                ">
+                            <div style="
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: center;
+                                    ">
+                                <div class="tl-dot"></div>
+                                <div class="tl-line" style="
+                                            flex: 1;
+                                            min-height: 48px;
+                                            margin-top: 4px;
+                                        "></div>
+                            </div>
+                            <div style="padding-bottom: 8px">
+                                <div class="tl-year">2025 – Sekarang</div>
+                                <div class="tl-title">
+                                    Politeknik Negeri Batam
+                                </div>
+                                <div class="tl-desc">
+                                    Mahasiswa aktif jurusan IT<br />Prodi
+                                    TRPL
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- TL 3 -->
+                        <div style="display: flex; gap: 16px">
+                            <div style="
+                                        display: flex;
+                                        flex-direction: column;
+                                        align-items: center;
+                                    ">
+                                <div class="tl-dot" style="
+                                            background: var(--magenta);
+                                            box-shadow:
+                                                0 0 0 3px rgba(255, 0, 204, 0.2),
+                                                0 0 12px var(--magenta);
+                                        "></div>
+                            </div>
+                            <div>
+                                <div class="tl-year" style="
+                                            color: var(--magenta);
+                                            text-shadow: 0 0 8px var(--magenta);
+                                        ">
+                                    Sekarang
+                                </div>
+                                <div class="tl-title">Terus Belajar</div>
+                                <div class="tl-desc">
+                                    Mengembangkan skill di bidang
+                                    pemrograman, desain, dan UI/UX.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SKILLS SUB-SECTION -->
+            <div class="cp-panel" style="padding: 36px">
+                <div style="
+                            display: grid;
+                            grid-template-columns: repeat(
+                                auto-fit,
+                                minmax(260px, 1fr)
+                            );
+                            gap: 36px;
+                            align-items: start;
+                        ">
+                    <!-- left -->
+                    <div class="fade-left">
+                        <div class="section-badge">Jurusan & Prodi</div>
+                        <h2 class="section-title" style="font-size: clamp(1.4rem, 3vw, 2rem)">
+                            IT – TRPL
+                        </h2>
+                        <div style="
+                                    font-family: 'Orbitron', monospace;
+                                    font-size: 0.85rem;
+                                    color: var(--cyan);
+                                    text-shadow: 0 0 10px var(--cyan);
+                                    margin: 6px 0 14px;
+                                ">
+                            (Teknik Rekayasa Perangkat Lunak)
+                        </div>
+                        <p style="
+                                    font-size: 0.85rem;
+                                    color: #64748b;
+                                    line-height: 1.8;
+                                ">
+                            Mempelajari pembuatan perangkat lunak mulai dari
+                            analisis kebutuhan, desain, coding, testing,
+                            hingga maintenance.
+                        </p>
+
+                        <!-- progress bars -->
+                        <div style="
+                                    margin-top: 24px;
+                                    display: flex;
+                                    flex-direction: column;
+                                    gap: 12px;
+                                ">
+                            <div>
+                                <div style="
+                                            display: flex;
+                                            justify-content: space-between;
+                                            margin-bottom: 4px;
+                                        ">
+                                    <span style="
+                                                font-size: 0.75rem;
+                                                color: #94a3b8;
+                                            ">Web Development</span>
+                                    <span style="
+                                                font-size: 0.72rem;
+                                                color: var(--cyan);
+                                                font-family:
+                                                    'Orbitron', monospace;
+                                            ">85%</span>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar-fill" data-width="85"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div style="
+                                            display: flex;
+                                            justify-content: space-between;
+                                            margin-bottom: 4px;
+                                        ">
+                                    <span style="
+                                                font-size: 0.75rem;
+                                                color: #94a3b8;
+                                            ">Programming Logic</span>
+                                    <span style="
+                                                font-size: 0.72rem;
+                                                color: var(--magenta);
+                                                font-family:
+                                                    'Orbitron', monospace;
+                                                text-shadow: 0 0 6px
+                                                    var(--magenta);
+                                            ">78%</span>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar-fill" data-width="78" style="
+                                                background: linear-gradient(
+                                                    90deg,
+                                                    var(--magenta),
+                                                    var(--purple)
+                                                );
+                                                box-shadow: 0 0 8px
+                                                    var(--magenta);
+                                            "></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div style="
+                                            display: flex;
+                                            justify-content: space-between;
+                                            margin-bottom: 4px;
+                                        ">
+                                    <span style="
+                                                font-size: 0.75rem;
+                                                color: #94a3b8;
+                                            ">UI/UX Design</span>
+                                    <span style="
+                                                font-size: 0.72rem;
+                                                color: var(--yellow);
+                                                font-family:
+                                                    'Orbitron', monospace;
+                                                text-shadow: 0 0 6px
+                                                    var(--yellow);
+                                            ">70%</span>
+                                </div>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar-fill" data-width="70" style="
+                                                background: linear-gradient(
+                                                    90deg,
+                                                    var(--yellow),
+                                                    #f97316
+                                                );
+                                                box-shadow: 0 0 8px
+                                                    var(--yellow);
+                                            "></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- right: skills grid -->
+                    <div class="fade-right">
+                        <div style="
+                                    font-size: 0.75rem;
+                                    color: #94a3b8;
+                                    margin-bottom: 16px;
+                                    font-family: 'Orbitron', monospace;
+                                    letter-spacing: 0.15em;
+                                ">
+                            SKILL YANG DIPELAJARI ✦
+                        </div>
+                        <div style="
+                                    display: grid;
+                                    grid-template-columns: repeat(2, 1fr);
+                                    gap: 10px;
+                                " id="skills-grid">
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <path fill="#e44d26" d="M5 3l2.4 27L16 32l8.6-2L27 3z" />
+                                    <path fill="#f16529" d="M16 30.3V5H26.8L24.7 28z" />
+                                    <path fill="#ebebeb"
+                                        d="M9.4 13h6.6v3H9.7l.3 3.5H16v3H7.4zm.7 8.5H13l.2 2.5L16 25v3.1l-5-1.4z" />
+                                    <path fill="#fff"
+                                        d="M16 13h6.6l-.3 3.5H16v3h5.9l-.5 5.5L16 26.1V23l2.8-.8.2-2.2H16z" />
+                                </svg>
+                                HTML5
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <path fill="#1572b6" d="M5 3l2.4 27L16 32l8.6-2L27 3z" />
+                                    <path fill="#33a9dc" d="M16 30.3V5H26.8L24.7 28z" />
+                                    <path fill="#ebebeb"
+                                        d="M9.4 13h6.6v3H9.7l.3 3.5H16v3H7.4zm.7 8.5H13l.2 2.5L16 25v3.1l-5-1.4z" />
+                                    <path fill="#fff"
+                                        d="M16 13h6.6l-.3 3.5H16v3h5.9l-.5 5.5L16 26.1V23l2.8-.8.2-2.2H16z" />
+                                </svg>
+                                CSS3
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <rect width="32" height="32" rx="3" fill="#f7df1e" />
+                                    <path fill="#323330"
+                                        d="M20.8 22.3c.5.8 1.1 1.4 2.3 1.4 1 0 1.6-.5 1.6-1.2 0-.8-.6-1.1-1.7-1.6l-.6-.3c-1.7-.7-2.8-1.6-2.8-3.5 0-1.7 1.3-3 3.4-3 1.5 0 2.5.5 3.3 1.8l-1.8 1.2c-.4-.7-.8-1-1.5-1-.7 0-1.1.4-1.1 1 0 .7.5 1 1.5 1.4l.6.3c2 .8 3.1 1.8 3.1 3.7 0 2.1-1.7 3.2-3.9 3.2-2.2 0-3.6-1-4.3-2.4zm-8.5.2c.4.7.7 1.2 1.5 1.2.8 0 1.3-.3 1.3-1.5v-8h2.3v8c0 2.5-1.5 3.6-3.6 3.6-1.9 0-3-1-3.6-2.2z" />
+                                </svg>
+                                JavaScript
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <circle cx="16" cy="16" r="3" fill="#61dafb" />
+                                    <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" stroke="#61dafb"
+                                        stroke-width="1.5" />
+                                    <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" stroke="#61dafb"
+                                        stroke-width="1.5" transform="rotate(60 16 16)" />
+                                    <ellipse cx="16" cy="16" rx="13" ry="5" fill="none" stroke="#61dafb"
+                                        stroke-width="1.5" transform="rotate(120 16 16)" />
+                                </svg>
+                                React
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <path fill="#3c873a"
+                                        d="M16 3L4 9.5v13L16 29l12-6.5v-13zm0 2.5l9 4.9v9.2L16 24.5l-9-4.9V10.4z" />
+                                    <path fill="#3c873a"
+                                        d="M11 15.6h2.2c0 1.1.9 1.5 2 1.5 1 0 1.8-.4 1.8-1.1 0-.8-.7-1-2.2-1.4-2-.5-3.5-1.1-3.5-3 0-1.9 1.5-3 3.7-3 2.3 0 3.8 1.1 3.8 3.2H16.6c0-.9-.7-1.3-1.7-1.3-.9 0-1.5.4-1.5 1s.5.9 2.1 1.3c2.1.5 3.7 1.1 3.7 3.1 0 2-1.7 3.2-4.1 3.2-2.5 0-4.1-1.2-4.1-3.5z" />
+                                </svg>
+                                Node.js
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <rect width="32" height="32" rx="3" fill="#777bb3" />
+                                    <path fill="#fff"
+                                        d="M9 22l1.5-8H13c1.5 0 2.5.8 2.5 2.2 0 2-1.4 3-3.2 3h-1.4l-.5 2.8H9zm2-4.8l.3-1.6h1.2c.8 0 1.2.4 1.2 1 0 .8-.5 1.2-1.3 1.2l-1.4-.1v-.5zm5.5 4.8l1.5-8H20c1.5 0 2.5.8 2.5 2.2 0 2-1.4 3-3.2 3h-1.4l-.5 2.8h-1.9zm2-4.8l.3-1.6h1.2c.8 0 1.2.4 1.2 1 0 .8-.5 1.2-1.3 1.2l-1.4-.1v-.5z" />
+                                </svg>
+                                PHP
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <path fill="#00618a"
+                                        d="M3 8c0-2.8 5.8-5 13-5s13 2.2 13 5v16c0 2.8-5.8 5-13 5S3 26.8 3 24V8z" />
+                                    <ellipse cx="16" cy="8" rx="13" ry="5" fill="#00758f" />
+                                    <ellipse cx="16" cy="8" rx="13" ry="5" fill="#f29111" opacity=".8" />
+                                    <path fill="none" stroke="#006" stroke-width=".5"
+                                        d="M3 12c0 2.8 5.8 5 13 5s13-2.2 13-5M3 16c0 2.8 5.8 5 13 5s13-2.2 13-5M3 20c0 2.8 5.8 5 13 5s13-2.2 13-5" />
+                                </svg>
+                                MySQL
+                            </div>
+
+                            <div class="skill-badge stagger-child fade-up">
+                                <svg class="skill-icon" viewBox="0 0 32 32">
+                                    <path fill="#f05032"
+                                        d="M29.5 14.3L17.7 2.5a1.8 1.8 0 0 0-2.6 0L12.5 5.1l3.3 3.3a2.1 2.1 0 0 1 2.7 2.7l3.2 3.2a2.1 2.1 0 1 1-1.3 1.2l-3-3v7.8a2.1 2.1 0 1 1-1.7 0V12a2.1 2.1 0 0 1-1.1-2.8L11.4 6 2.5 14.9a1.8 1.8 0 0 0 0 2.6l11.8 11.8a1.8 1.8 0 0 0 2.6 0l12.6-12.6a1.8 1.8 0 0 0 0-2.4z" />
+                                </svg>
+                                Git & Github
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="neon-divider"></div>
+
+    <!-- ══════════════════════════════════
+     SOCIAL SECTION
+══════════════════════════════════ -->
+    <section id="social" class="section-darker" style="padding: 80px 0">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px">
+            <div class="sec-header-center fade-up">
+                <div class="section-badge" style="display: inline-flex; margin-bottom: 10px">
+                    Media Sosial
+                </div>
+                <h2 class="section-title flicker-title" style="letter-spacing: 0.2em">
+                    MEDIA SOSIAL
+                </h2>
+                <div class="neon-underline"></div>
+            </div>
+
+            <div style="
+                        display: grid;
+                        grid-template-columns: repeat(
+                            auto-fit,
+                            minmax(140px, 1fr)
+                        );
+                        gap: 16px;
+                    ">
+                <!-- Instagram -->
+                <div class="social-card fade-up stagger-child"
+                    onclick="window.open('https://www.instagram.com/demon_vyyn?igsh=MXZnM3h3eWx4ejdjZw==', '_blank')">
+                    <div class="social-icon-wrap" style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #f58529,
+                                    #dd2a7b,
+                                    #8134af
+                                );
+                            ">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="2" y="2" width="20" height="20" rx="5" stroke="white" stroke-width="2" />
+                            <circle cx="12" cy="12" r="4" stroke="white" stroke-width="2" />
+                            <circle cx="17.5" cy="6.5" r="1.5" fill="white" />
+                        </svg>
+                    </div>
+                    <div class="social-name">Instagram</div>
+                    <div class="social-handle">@XiaoVyyn</div>
+                </div>
+
+                <!-- Facebook -->
+                <div class="social-card fade-up stagger-child"
+                    onclick="window.open('https://www.facebook.com/share/1bHvRXsyjh/', '_blank')"
+                    style="--hover-color: #1877f2">
+                    <div class="social-icon-wrap" style="background: #1877f2">
+                        <svg viewBox="0 0 24 24" fill="white">
+                            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                        </svg>
+                    </div>
+                    <div class="social-name">Facebook</div>
+                    <div class="social-handle">@Muhammad Arifin</div>
+                </div>
+
+                <!-- WeChat -->
+                <div class="social-card fade-up stagger-child" onclick="window.open('#', '_blank')">
+                    <div class="social-icon-wrap" style="background: #07c160">
+                        <svg viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M8.5 3C4.4 3 1 5.8 1 9.3c0 1.9 1 3.6 2.7 4.7l-.6 1.9 2.1-1c.6.2 1.3.3 2 .3.2 0 .5 0 .7-.1-.1-.4-.2-.7-.2-1.1 0-3.1 2.8-5.6 6.3-5.6h.2C13.5 5.2 11.2 3 8.5 3z" />
+                            <path
+                                d="M15.5 9.5c-3 0-5.5 2-5.5 4.5s2.5 4.5 5.5 4.5c.6 0 1.3-.1 1.8-.3l2.1 1-.7-1.9c1.4-1 2.3-2.5 2.3-4.3 0-2.5-2.2-4.5-5.5-4.5z" />
+                        </svg>
+                    </div>
+                    <div class="social-name">WeChat</div>
+                    <div class="social-handle">@DemonKings</div>
+                </div>
+
+                <!-- TikTok -->
+                <div class="social-card fade-up stagger-child" onclick="window.open('#', '_blank')">
+                    <div class="social-icon-wrap" style="background: #010101; border: 1px solid #333">
+                        <svg viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M20.317 4.369a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.249a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.249.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.027c.462-.63.874-1.295 1.226-1.99a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.9.077.077 0 0 1-.008-.128c.127-.095.254-.195.375-.296a.074.074 0 0 1 .077-.01c3.927 1.793 8.18 1.793 12.061 0a.073.073 0 0 1 .078.009c.121.101.248.202.376.297a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.9.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.86 19.86 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.673-3.549-13.661a.061.061 0 0 0-.031-.03z" />
+                        </svg>
+                    </div>
+                    <div class="social-name">Discord</div>
+                    <div class="social-handle">@XiaoVyyn</div>
+                </div>
+
+
+                <!-- GitHub -->
+                <div class="social-card fade-up stagger-child"
+                    onclick="window.open('https://github.com/DemonVyyn', '_blank')">
+                    <div class="social-icon-wrap" style="
+                                background: #161b22;
+                                border: 1px solid #30363d;
+                            ">
+                        <svg viewBox="0 0 24 24" fill="white">
+                            <path
+                                d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.87 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z" />
+                        </svg>
+                    </div>
+                    <div class="social-name">GitHub</div>
+                    <div class="social-handle">@DemonVyyn</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="neon-divider"></div>
+
+    <!-- ══════════════════════════════════
+     GAMING SECTION
+══════════════════════════════════ -->
+    <section id="gaming" class="section-dark" style="padding: 80px 0">
+        <div style="max-width: 1200px; margin: 0 auto; padding: 0 24px">
+            <div class="sec-header-center fade-up">
+                <div class="section-badge">Gaming</div>
+                <h2 class="section-title flicker-title" style="letter-spacing: 0.2em">
+                    GAME FAVORIT
+                </h2>
+                <div class="neon-underline"></div>
+            </div>
+
+            <div class="game-grid" style="
+                        display: grid;
+                        grid-template-columns: 1fr 1fr;
+                        gap: 24px;
+                        align-items: stretch;
+                    ">
+                <!-- Mobile Legends -->
+                <div class="game-card fade-left">
+                    <div class="game-inner" style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #050e2a 0%,
+                                    #0a1d55 50%,
+                                    #0d2a70 100%
+                                );
+                            ">
+                        <div class="game-glow" style="
+                                    background: #1d4ed8;
+                                    top: -40px;
+                                    left: -40px;
+                                "></div>
+                        <div class="game-glow" style="
+                                    background: rgba(0, 245, 255, 0.3);
+                                    bottom: -40px;
+                                    right: -40px;
+                                "></div>
+
+                        <div class="game-logo-box" style="
+                                    background: linear-gradient(
+                                        135deg,
+                                        #1565c0,
+                                        #0d47a1
+                                    );
+                                    box-shadow: 0 0 30px rgba(21, 101, 192, 0.4);
+                                ">
+                            <svg width="80" height="80" viewBox="0 0 100 100">
+                                <polygon points="50,5 93,27 93,73 50,95 7,73 7,27" fill="none" stroke="#FFD700"
+                                    stroke-width="3.5" />
+                                <polygon points="50,16 82,32 82,68 50,84 18,68 18,32" fill="rgba(21,101,192,0.8)" />
+                                <div class="game-logo-box" style="
+        background: linear-gradient(135deg, #4c1d95, #6d28d9);
+        box-shadow: 0 0 30px rgba(109, 40, 217, 0.4);
+    ">
+                                    <img src="/assets/ml.jpg" alt="Mobile Legends" style="
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+        ">
+                                </div>
+
+                        </div>
+
+                        <div class="game-info">
+                            <div class="game-title">
+                                Mobile Legends: Bang Bang
+                            </div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="#93c5fd" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        Role Main
+                                    </div>
+                                    <div class="game-stat-value">
+                                        Midlaner,Jungler,Goldlaner
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="#fbbf24">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        Rank Tertinggi
+                                    </div>
+                                    <div class="game-stat-value" style="color: #fbbf24">
+                                        Glory
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="#93c5fd" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <path d="M3 9h18M9 21V9" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        ID Game
+                                    </div>
+                                    <div class="game-stat-value">
+                                        320352800
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Honor of Kings -->
+                <div class="game-card fade-right">
+                    <div class="game-inner" style="
+                                background: linear-gradient(
+                                    135deg,
+                                    #0f0520 0%,
+                                    #1e0b40 50%,
+                                    #2a1060 100%
+                                );
+                            ">
+                        <div class="game-glow" style="
+                                    background: #7c3aed;
+                                    top: -40px;
+                                    left: -40px;
+                                "></div>
+                        <div class="game-glow" style="
+                                    background: rgba(255, 0, 204, 0.3);
+                                    bottom: -40px;
+                                    right: -40px;
+                                "></div>
+
+                        <div class="game-logo-box" style="
+                                    background: linear-gradient(
+                                        135deg,
+                                        #4c1d95,
+                                        #6d28d9
+                                    );
+                                    box-shadow: 0 0 30px rgba(109, 40, 217, 0.4);
+                                ">
+                            <div class="game-logo-box" style="
+        background: linear-gradient(135deg, #4c1d95, #6d28d9);
+        box-shadow: 0 0 30px rgba(109, 40, 217, 0.4);
+    ">
+                                <img src="/assets/hok.jpg" alt="Honor of Kings" style="
+            width: 70px;
+            height: 70px;
+            object-fit: contain;
+        ">
+                            </div>
+
+                        </div>
+
+                        <div class="game-info">
+                            <div class="game-title">Honor of Kings</div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="2">
+                                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        Role Main
+                                    </div>
+                                    <div class="game-stat-value">
+                                        Midlaner,Jungling,FarmLaner
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="#fbbf24">
+                                        <polygon
+                                            points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        Rank Tertinggi
+                                    </div>
+                                    <div class="game-stat-value" style="color: #fbbf24">
+                                        GrandMaster
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="game-stat">
+                                <div class="game-stat-icon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" />
+                                        <path d="M3 9h18M9 21V9" />
+                                    </svg>
+                                </div>
+                                <div>
+                                    <div class="game-stat-label">
+                                        ID Game
+                                    </div>
+                                    <div class="game-stat-value">
+                                        6431524749857429007
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ══════════════════════════════════
+     FOOTER
+══════════════════════════════════ -->
+    <footer>
+        <div class="footer-inner">
+            <a href="#home" style="
+                        font-family: 'Orbitron', monospace;
+                        font-weight: 900;
+                        font-size: 1.1rem;
+                        color: var(--cyan);
+                        text-shadow: 0 0 10px var(--cyan);
+                        text-decoration: none;
+                        letter-spacing: 0.1em;
+                    ">
+                Wang<span style="
+                            color: var(--magenta);
+                            text-shadow: 0 0 10px var(--magenta);
+                        ">Vyyn</span><span style="
+                            color: var(--yellow);
+                            text-shadow: 0 0 8px var(--yellow);
+                        ">.</span>
+            </a>
+            <p class="footer-copy">
+                © 2025 Muhammad Arifin — All rights reserved.
+            </p>
+
+            <a href="#home" class="footer-link">TOP ↑</a>
+        </div>
+        </div>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
